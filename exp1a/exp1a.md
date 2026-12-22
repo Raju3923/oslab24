@@ -1,5 +1,5 @@
 # Basic Linux Commands
-date
+## date
 cal
 who
 who am i
