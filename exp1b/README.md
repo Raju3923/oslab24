@@ -1,4 +1,5 @@
 # unix commands
-## fork and getid
+## fork,grep,list
 ### output
 ![images](images//image.png)
+![images](images/image2.png)
